@@ -12,7 +12,7 @@ while vitorias < 10 and derrotas < 10:
     try:
         numPlayer = int(input("Digite um número entre 1 e 10: "))
     except:
-        print("Digite apenas números")
+        print("Digite apenas números inteiros")
         continue
 
     if numPlayer >= 1 and numPlayer <= 10:
